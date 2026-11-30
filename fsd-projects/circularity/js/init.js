@@ -20,7 +20,7 @@ var init = function (window) {
         ///////////////////
         
         // TODO 1 : Declare and initialize our variables
-        circles = [];
+        var circles = [];
 
 
         // TODO 2 : Create a function that draws a circle 
@@ -40,7 +40,7 @@ var init = function (window) {
         for (var i = 0; i < 25; i++) {
         drawCircle()
         }
-}
+
 
 
 
@@ -61,8 +61,10 @@ var init = function (window) {
            
 
             // TODO 8 / TODO 9 : Iterate over the array
-           
-            
+           for (var i = 0; i < circles.length; i++) {
+           physikz.updatePosition(circles[i]);
+           game.checkCirclePosition(circles[i]);
+          }   
         }
     
         /* 
